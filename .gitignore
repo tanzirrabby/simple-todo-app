@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Local storage data
+*.local
+
+# Vercel cache
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
